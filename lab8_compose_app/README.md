@@ -13,7 +13,7 @@ Install Docker Engine and Docker Compose plugin:
 
 ```bash
 sudo apt update
-sudo apt install -y docker.io docker-compose-v2
+sudo apt install -y docker.io docker-compose-plugin || sudo apt install -y docker.io docker-compose-v2
 sudo usermod -aG docker "$USER"
 newgrp docker
 docker --version
