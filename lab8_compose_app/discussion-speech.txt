@@ -1,0 +1,10 @@
+Today I will present my Docker Compose lab application.
+My project is a task board with a web interface and a MySQL database.
+I used Flask for the backend and HTML for the frontend page.
+Docker Compose starts three containers: app, database, and phpMyAdmin.
+The app allows users to add a task with a title and a short description.
+All tasks are stored in MySQL and shown in a table on the main page.
+I added sorting options by creation time and by title.
+Each row has a delete button, so users can remove unnecessary data quickly.
+This architecture demonstrates service separation and container networking.
+The result is a simple but complete CRUD-style system suitable for learning Compose basics.
